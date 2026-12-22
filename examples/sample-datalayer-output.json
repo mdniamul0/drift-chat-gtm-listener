@@ -1,0 +1,9 @@
+[
+  {
+    "event": "drift_chat",
+    "chat_action": "email_captured",
+    "conversation_id": "3812345678",
+    "is_first_message": false,
+    "page_path": "/pricing/"
+  }
+]
